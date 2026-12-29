@@ -8,4 +8,4 @@ There is only one big commit in the beginning beacuse I made the project, but di
 First of all enter the frontend folder and navigate to different files and folders which is in the standard structure of  react 
 
 
-...Work in progress...
+#### **...Work in progress...**
